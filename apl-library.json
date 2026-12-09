@@ -1,20 +1,20 @@
 {
-  "name": "pulsectl",
-  "package": "pulsectl",
-  "version": "1.0.0",
-  "title": "مكتبة pulsectl — مكتبة pulsectl للغة APL للغة APL",
-  "description": "مكتبة pulsectl للغة APL. كلمات عربية للغة APL تلف حزمة pulsectl.",
-  "entry": "pulsectl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pulsectl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pulsectl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pulsectl"
+ "name": "pulsectl",
+ "package": "pulsectl",
+ "version": "1.0.0",
+ "title": "مكتبة pulsectl للغة APL",
+ "description": "مكتبة pulsectl للغة APL. كلمات عربية للغة APL تلف حزمة pulsectl.",
+ "entry": "pulsectl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pulsectl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pulsectl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pulsectl"
 }
